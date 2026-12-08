@@ -1,8 +1,7 @@
-## 👋 Hi, I’m @Nosorozhek
+## 👋 Hi, I’m Tima
 ## 📫 How to reach me:
 * [Gmail](nosorozhek239@gmail.com)
-* [Telegram](t.me/Nosorozhek239)
-* [VK](vk.com/nosorozhek239)
+* [Telegram](t.me/nosorozhek239)
 
 <!---
 Nosorozhek/Nosorozhek is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
